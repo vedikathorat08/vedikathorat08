@@ -7,7 +7,7 @@
 
 - 🌱 Currently exploring **Computer Vision, Multi-Agent Systems & Generative AI**  
 - 💬 Ask me about **Python, React.js, MERN, AI/ML, UI/UX**  
-- 📫 Reach me at **vedikathorat012@example.com**  
+- 📫 Reach me at **vedikathorat012@gmail.com**  
 - ⚡ Fun fact: **I’ve built projects across AI, IoT, VR, and Web!**  
 
 ---

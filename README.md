@@ -1,3 +1,4 @@
+
 # Hi 👋, I'm Vedika Thorat
 
 ### AI/ML Engineer | Generative AI Enthusiast | Full-Stack Developer 🚀
@@ -12,7 +13,7 @@ I enjoy working across **Machine Learning, Computer Vision, Generative AI, and F
 - 🏆 Best Presenter Award – EIRTM 2026 / ICECIT 2026 for AI-based cybersecurity research.
 - 📚 Research interests: AI-driven cybersecurity, intelligent systems and applied machine learning.
 - 💬 Ask me about **Python, Machine Learning, Deep Learning, React.js, MERN Stack & SQL**
-- 📫 Reach me at: [**vedikathorat012@gmail.com**](mailto\:vedikathorat012@gmail.com)
+- 📫 Reach me at: **[vedikathorat012@gmail.com](mailto:vedikathorat012@gmail.com)**
 
 ---
 
@@ -75,37 +76,51 @@ Developed a CNN-based image classification model for detecting plant diseases, a
 
 ## 🛠️ Languages, Frameworks & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,html,css](https://skillicons.dev/icons?i=python,cpp,java,js,html,css)" /> \</p>
+![Python](https://skillicons.dev/icons?i=python)
+![C++](https://skillicons.dev/icons?i=cpp)
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
 
-### AI / Machine Learning / Data Science
+### 🤖 AI / Machine Learning / Data Science
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \</p>
+![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
+![PyTorch](https://skillicons.dev/icons?i=pytorch)
+![OpenCV](https://skillicons.dev/icons?i=opencv)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### Generative AI & Development
+### 🧠 Generative AI & Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask)" />
-&#x20; \<br/>\<br/>
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-0066CC?style=for-the-badge](https://img.shields.io/badge/RAG-0066CC?style=for-the-badge)" />
-\</p>
+![React](https://skillicons.dev/icons?i=react)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-### Databases, Cloud & Developer Tools
+### 🗄️ Databases, Cloud & Developer Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,figma,postman,linux,vscode](https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,figma,postman,linux,vscode)" />
-\</p>
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Docker](https://skillicons.dev/icons?i=docker)
+![Figma](https://skillicons.dev/icons?i=figma)
+![Postman](https://skillicons.dev/icons?i=postman)
+![Linux](https://skillicons.dev/icons?i=linux)
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
-### Data Visualization
+### 📊 Data Visualization
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-\</p>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ---
 
@@ -120,32 +135,24 @@ Developed a CNN-based image classification model for detecting plant diseases, a
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=vedikathorat08&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=vedikathorat08\&show_icons=true\&theme=radical\&hide_border=true)" alt="GitHub Stats" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vedikathorat08&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vedikathorat08&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vedikathorat08\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikathorat08&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=vedikathorat08&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=vedikathorat08\&theme=radical\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vedikathorat08&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect!
 
-\<p align="left">
-&#x20; \<a href="mailto\:vedikathorat012\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/vedika-thorat-abb34828b/](https://www.linkedin.com/in/vedika-thorat-abb34828b/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/vedikathorat08](https://github.com/vedikathorat08)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedikathorat012@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedika-thorat-abb34828b/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedikathorat08)
 
 💡 *Always curious, always learning, and always building something new!* 🚀

@@ -8,7 +8,7 @@ I enjoy working across **Machine Learning, Computer Vision, Generative AI, and F
 
 - 🔭 Currently exploring **Generative AI, LLMs, RAG, Multi-Agent Systems & Computer Vision**
 - 🧠 Interested in **AI Engineering, Machine Learning, Data Science & Software Development**
-- 💻 Experienced in building end-to-end AI/ML and full-stack applications.
+- 💻 Experienced in developing AI/ML and full-stack applications.
 - 🏆 Best Presenter Award – EIRTM 2026 / ICECIT 2026 for AI-based cybersecurity research.
 - 📚 Research interests: AI-driven cybersecurity, intelligent systems and applied machine learning.
 - 💬 Ask me about **Python, Machine Learning, Deep Learning, React.js, MERN Stack & SQL**
@@ -18,17 +18,21 @@ I enjoy working across **Machine Learning, Computer Vision, Generative AI, and F
 
 ## 🚀 Featured Projects
 
-### 🔐 AI-Based Intrusion Monitoring Using SIEM Logs
+### 🤖 Enhanced Q&A Chatbot with Ollama
 
-An AI-powered cybersecurity monitoring system integrating SIEM logs and machine learning to identify suspicious activities and potential network intrusions.
+An AI-powered question-answering chatbot exploring locally running Large Language Models (LLMs) to provide intelligent conversational responses.
 
-- Integrated Wazuh and Suricata for security monitoring.
-- Experimented with Random Forest and XGBoost for intrusion detection.
-- Developed an interactive SOC dashboard using React and Flask.
-- Worked with cybersecurity datasets including CIC and UNSW-NB15.
-- Containerized the application using Docker.
+**Tech:** Python, Ollama, Generative AI, LLMs.
 
-**Tech:** Python, Machine Learning, XGBoost, Wazuh, Suricata, React.js, Flask, Docker.
+### 📈 Stock Monitoring Tool
+
+Developed a web-based stock monitoring application using the MERN stack.
+
+- Built a full-stack web application.
+- Integrated frontend and backend functionality.
+- Worked with database operations and application development.
+
+**Tech:** MongoDB, Express.js, React.js, Node.js.
 
 ### 👤 Face Recognition Application
 
@@ -43,20 +47,29 @@ Developed a Siamese Neural Network-based face verification application using dee
 
 🔗 [View Project on GitHub](https://github.com/vedikathorat08/Face_Recognition_App)
 
+---
+
+## 🔬 Research & Development
+
+### 🔐 AI-Based Intrusion Monitoring Using SIEM Logs
+
+Developed an AI-driven cybersecurity monitoring system integrating SIEM logs and machine learning to identify suspicious activities and potential network intrusions.
+
+- Integrated Wazuh and Suricata for security monitoring.
+- Experimented with Random Forest and XGBoost for intrusion detection.
+- Developed an interactive SOC dashboard using React.js and Flask.
+- Worked with CIC and UNSW-NB15 cybersecurity datasets.
+- Implemented deployment using Docker and Cloudflare Tunnel.
+
+**Tech:** Python, Machine Learning, XGBoost, Wazuh, Suricata, React.js, Flask, Docker.
+
+🏆 **Best Presenter Award – EIRTM 2026 / ICECIT 2026, Paris.**
+
 ### 🌱 Plant Disease Detection
 
 Developed a CNN-based image classification model for detecting plant diseases, achieving approximately 94% validation accuracy.
 
 **Tech:** Python, CNN, TensorFlow, Deep Learning, Computer Vision.
-
-### 🌐 Full-Stack & Other Projects
-
-Also explored and developed projects involving:
-
-- Weather Application – React.js and API integration.
-- WebRTC-based real-time communication using Socket.io.
-- Robotics mini-console using ROS 2.
-- IoT and interactive VR-based applications.
 
 ---
 
@@ -64,23 +77,22 @@ Also explored and developed projects involving:
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,html,css](https://skillicons.dev/icons?i=python,cpp,java,js,html,css)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,html,css](https://skillicons.dev/icons?i=python,cpp,java,js,html,css)" /> \</p>
 
 ### AI / Machine Learning / Data Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" />
-&#x20; \<br/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \</p>
 
 ### Generative AI & Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask,fastapi](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask,fastapi)" />   \<br/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/RAG-0066CC?style=for-the-badge](https://img.shields.io/badge/RAG-0066CC?style=for-the-badge)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,flask)" />
+&#x20; \<br/>\<br/>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-0066CC?style=for-the-badge](https://img.shields.io/badge/RAG-0066CC?style=for-the-badge)" />
+\</p>
 
 ### Databases, Cloud & Developer Tools
 
@@ -100,9 +112,9 @@ Also explored and developed projects involving:
 ## 🏆 Achievements & Research
 
 - 🥇 **Best Presenter Award** – EIRTM 2026 / ICECIT 2026, Paris, for research on *AI-Based Intrusion Monitoring Using SIEM Logs*.
-- 📄 Research publication with Springer Nature – Atlantis Press.
+- 📄 Research publication with **Springer Nature – Atlantis Press**.
 - 🥉 **3rd Prize – ISNASD 2025** for eDNA Metabarcoding & Machine Learning for Riverine Studies.
-- 📚 Accepted book chapter with Bentham Science.
+- 📚 Accepted book chapter with **Bentham Science**.
 
 ---
 
@@ -110,6 +122,9 @@ Also explored and developed projects involving:
 
 \<p align="center">
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=vedikathorat08&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=vedikathorat08\&show_icons=true\&theme=radical\&hide_border=true)" alt="GitHub Stats" />
+\</p>
+
+\<p align="center">
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vedikathorat08&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vedikathorat08\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages" />
 \</p>
 
@@ -134,4 +149,3 @@ Also explored and developed projects involving:
 \</p>
 
 💡 *Always curious, always learning, and always building something new!* 🚀
-
